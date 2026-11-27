@@ -4,7 +4,7 @@ resource "aws_instance" "edwynow_ec2" {
   instance_type = "t3.micro"
 
   tags = {
-    Name        = "peoplesworld-app"
+    Name        = "edwynowd-app"
     Environment = "Dev"
   }
 }
